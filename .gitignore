@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build-Verzeichnisse
+**/bin/
+**/obj/
+
+# SQLite-Datenbank
+*.db
+*.db-shm
+*.db-wal
+
+# Lokale Konfiguration
+appsettings.Development.local.json
+
+# Betriebssystem
+Thumbs.db
+.DS_Store

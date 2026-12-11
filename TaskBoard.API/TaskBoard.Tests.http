@@ -1,0 +1,50 @@
+@baseUrl = https://localhost:7003
+
+### Alle Aufgaben abrufen
+
+GET {{baseUrl}}/api/tasks
+Accept: application/json
+
+
+### Neue Aufgabe erstellen
+
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "",
+  "description": "Test"
+}
+
+
+### Einzelne Aufgabe abrufen
+
+GET {{baseUrl}}/api/tasks/2
+Accept: application/json
+
+
+### Aufgabe bearbeiten
+
+PUT {{baseUrl}}/api/tasks/2
+Content-Type: application/json
+
+{
+  "title": "REST API fertigstellen",
+  "description": "Validierung und Tests ergänzen",
+  "status": "Todo"
+}
+
+
+### Status ändern
+
+PATCH {{baseUrl}}/api/tasks/3/status
+Content-Type: application/json
+
+{
+  "status": "Abgeschlossen"
+}
+
+
+### Aufgabe löschen
+
+DELETE {{baseUrl}}/api/tasks/2
